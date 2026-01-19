@@ -4,11 +4,11 @@ import { addItem } from '../component/store/Store'
 
 
 const sampleItems = [
-  { id: 1, name: 'Яблоки', price: 100, qty: 1 },
-  { id: 2, name: 'Бананы', price: 90, qty: 1 },
-  { id: 3, name: 'Молоко', price: 80, qty: 1 },
-  { id: 4, name: 'Хлеб', price: 50, qty: 1 },
-  { id: 5, name: 'Сыр', price: 70, qty: 1 },
+  { id: 1, name: 'Яблоки 🍎', price: 100, qty: 1 },
+  { id: 2, name: 'Бананы 🍌', price: 90, qty: 1 },
+  { id: 3, name: 'Молоко 🥛 ', price: 80, qty: 1 },
+  { id: 4, name: 'Хлеб 🍞', price: 50, qty: 1 },
+  { id: 5, name: 'Сыр 🧀 ', price: 70, qty: 1 },
 ]
 
 export default function AddItemForm() {
@@ -71,7 +71,7 @@ export default function AddItemForm() {
           onChange={e => setCustomItem({ ...customItem, qty: Number(e.target.value) })}
         />
         <button type="submit" disabled={!customItem.name.trim()}>
-          Добавить свой товар
+          Добавить свой товар 
         </button>
       </form>
     </div>

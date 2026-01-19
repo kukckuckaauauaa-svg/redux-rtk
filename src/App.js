@@ -3,6 +3,7 @@ import ToggleBox from "./component/store/ToogleBox";
 import EditTodoForm from "./component/store/todo/EditTodoForm";
 import TodoList from "./component/store/todo/TodoList";
 import Item from "./item/Item";
+import Stat from "./component/Stat";
 
 
 
@@ -14,6 +15,7 @@ function App() {
       {/* <ToggleBox/> */}
       {/* <EditTodoForm/> */}
       <Item/>
+      <Stat/>
     </div>
   );
 }

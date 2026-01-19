@@ -25,7 +25,7 @@ export default function CartList() {
 
   return (
     <div style={{ marginBottom: "20px" }}>
-      <h3>Корзина покупок ({items.length} товаров)</h3>
+      <h3>Корзина покупок 🧺 ({items.length} товаров)</h3>
       
       <div style={{ marginBottom: "15px" }}>
         <strong>Общая стоимость: </strong>
